@@ -84,7 +84,7 @@ Apply ASD-STE100 to this instruction
 
 Or paste text and ask Claude to "disambiguate this" / "apply STE100 to this" / "reduce ambiguity in this output."
 
-You get the rewritten text back and nothing else. To see which rules were applied, add "show the diff" or "explain the changes" to the request.
+You get the rewritten text back and nothing else, apart from the lines the output always keeps: a byline, links, and the closing `Status:`, `Work in progress:` and `Your action:` lines. To see which rules were applied, add "show the diff" or "explain the changes" to the request.
 
 ## Scope
 

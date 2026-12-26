@@ -18,7 +18,7 @@ This skill borrows that same discipline for a different reader: an **AI agent or
 - An agent's output (explanation, instruction, log message, tool description) reads as dense, jargon-heavy, or ambiguous.
 - Text will be consumed by another agent, a translation pipeline, or a non-native English reader, and misparsing has a real cost.
 - You are writing a prompt, system message, or tool description and want to remove ambiguity before a model ever sees it.
-- You want a **before/after** comparison showing exactly which rule was violated and how the rewrite fixes it. Ask for it — the default output is the rewritten text alone (see Output Format).
+- You want a **before/after** comparison showing exactly which rule was violated and how the rewrite fixes it. Ask for it — the default output is the rewritten text alone, with the lines in Lines to Keep (see Output Format).
 
 This skill is not for creative or marketing copy — STE is deliberately flat and literal. Do not apply it to text where voice, nuance, or persuasion is the point.
 
@@ -100,7 +100,7 @@ These six habits cover most of what makes machine-written English hard to parse.
 
 ## Output Format
 
-**Default: the rewritten text, and nothing else.** Most callers want a result they can paste straight into a tool description, an error string, or a prompt. Print the simplified text on its own, with the lines in Lines to Keep still in it. Do not add a preamble about this skill, a mode announcement, a violation count, a summary of what changed, a rule table, or a closing offer to explain further.
+**Default: the rewritten text, and nothing else.** Lines to Keep, below, are part of that text. Most callers want a result they can paste straight into a tool description, an error string, or a prompt. Print the simplified text on its own, with the lines in Lines to Keep still in it. Do not add a preamble about this skill, a mode announcement, a violation count, a summary of what changed, a rule table, or a closing offer to explain further.
 
 The one permitted addition: if step 4 kept a longer phrasing on purpose, add a single line after the text, prefixed `Kept as-is:`, naming the phrase and the precision that would have been lost. If the text ends with the closing lines below, put this line before them. Omit the line when there is nothing to report.
 
